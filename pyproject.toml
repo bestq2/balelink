@@ -20,7 +20,7 @@ classifiers = [
   "Topic :: Communications :: Chat",
   "Typing :: Typed",
 ]
-dependencies = ["aiobale-py>=0.3.10"]
+dependencies = ["aiobale-py==0.3.10"]
 
 [project.optional-dependencies]
 gateway = ["fastapi>=0.110", "uvicorn>=0.27", "httpx>=0.26"]
